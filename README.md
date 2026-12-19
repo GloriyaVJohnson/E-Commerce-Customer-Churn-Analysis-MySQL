@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/project-banner.png"
+       alt="E-Commerce Customer Churn Analysis Using MySQL"
+       width="100%">
+</p>
+
 # E-Commerce Customer Churn Analysis Using MySQL
 
 ## Project Overview
