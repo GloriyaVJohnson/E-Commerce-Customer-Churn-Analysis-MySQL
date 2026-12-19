@@ -160,6 +160,8 @@ The analysis retrieves return details along with customer information for custom
 ```text
 Module_End_Assignment-MySQL
 │
+├──assets
+│   └── project-banner.png
 ├── Screenshots
 │   ├── Data_Cleaning
 │   ├── Data_Exploration_and_Analysis
